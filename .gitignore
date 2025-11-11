@@ -1,0 +1,11 @@
+# Dependências
+.ipynb_checkpoints/
+amb_virtual-projeto_de_tinyml/
+dataset_de_trabalho - Copia/
+datasets/
+datasets_brutos/
+logs/
+models/
+classe_outros/
+dataset_de_trabalho/
+videos/
